@@ -1,7 +1,7 @@
 {
   "promo": "DFASM2",
   "annee": "2026-2027",
-  "genere": "2026-11-30T22:33:29.549Z",
+  "genere": "2026-12-02T10:51:52.059Z",
   "nb": 246,
   "events": [
     {
@@ -1266,10 +1266,10 @@
       "debut": "09:00",
       "fin": "18:00",
       "matiere": "Cycle 2",
-      "libelle": "EDN blanc interrégional",
+      "libelle": "Corrections : infos dans moodle",
       "type": "edn",
-      "site": "PSL ou zoom",
-      "salle": "amphi E",
+      "site": "zoom",
+      "salle": "ZOOM lien dans moodle",
       "promo": "DFASM2",
       "id": "2026-12-02-cycle-2-09-00",
       "source": "cycle2"
@@ -1279,10 +1279,10 @@
       "debut": "09:00",
       "fin": "18:00",
       "matiere": "Cycle 2",
-      "libelle": "EDN blanc interrégional",
+      "libelle": "Corrections : infos dans moodle",
       "type": "edn",
-      "site": "PSL ou zoom",
-      "salle": "amphi E",
+      "site": "PSL",
+      "salle": "Zoom matin  / amphi E à 14h pour LCA en mixte  - lien dans moodle et ici car moodle fermé jeudi",
       "promo": "DFASM2",
       "id": "2026-12-03-cycle-2-09-00",
       "source": "cycle2"
@@ -1292,10 +1292,10 @@
       "debut": "09:00",
       "fin": "18:00",
       "matiere": "Cycle 2",
-      "libelle": "EDN blanc interrégional",
+      "libelle": "Corrections : infos dans moodle",
       "type": "edn",
-      "site": "PSL ou zoom",
-      "salle": "amphi E",
+      "site": "zoom",
+      "salle": "ZOOM lien dans moodle et ici car moodle fermé vendredi",
       "promo": "DFASM2",
       "id": "2026-12-04-cycle-2-09-00",
       "source": "cycle2"
