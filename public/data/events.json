@@ -1,7 +1,7 @@
 {
   "promo": "DFASM2",
   "annee": "2026-2027",
-  "genere": "2026-12-16T01:10:35.593Z",
+  "genere": "2026-12-17T16:33:36.549Z",
   "nb": 246,
   "events": [
     {
@@ -1476,8 +1476,8 @@
       "matiere": "Cycle 2",
       "libelle": "OPH",
       "type": "conf",
-      "site": "PSL105",
-      "salle": "pas d'amphi ---) ZOOM",
+      "site": "zoom",
+      "salle": "https://zoom.us/j/97464673794?pwd=mEBGg8KmLMwTK1BDbFEw8wh8wEaOnK.1",
       "promo": "DFASM2",
       "id": "2026-12-17-cycle-2-18-30",
       "source": "cycle2"
